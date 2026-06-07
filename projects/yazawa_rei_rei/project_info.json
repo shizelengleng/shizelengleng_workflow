@@ -1,0 +1,101 @@
+{
+  "project_name": "矢泽冷冷",
+  "character_name_en": "Yazawa ReiRei",
+  "created_date": "2026-06-07",
+  "description": "OC原创角色 - 冷酷涩气风格少女",
+  "character_profile": {
+    "age": 18,
+    "gender": "female",
+    "hair": "medium short black hair, messy cool hairstyle, hair over left eye",
+    "eyes": "striking blue eyes, slit pupils",
+    "features": "mole under left eye",
+    "body": {
+      "height": "165cm (estimated)",
+      "build": "slim",
+      "bust": "C cup"
+    }
+  },
+  "outfits": {
+    "v1_black": {
+      "name": "黑色酷girl",
+      "top": "off-shoulder black top, chain detail",
+      "bottom": "black high-waisted shorts",
+      "legs": "black thighhighs, sheer pantyhose",
+      "accessories": "black choker, silver ear cuff, silver ring"
+    },
+    "v2_white_angel": {
+      "name": "纯白天使",
+      "top": "white loose sweater, oversized, one shoulder",
+      "bottom": "white shorts",
+      "legs": "white thighhighs, glossy white stockings",
+      "accessories": "silver choker, silver ear cuff, silver ring"
+    },
+    "v2_white_sweet": {
+      "name": "奶白甜酷",
+      "top": "cream white fitted top, tight clothing",
+      "bottom": "white pleated skirt",
+      "legs": "white milky thighhighs, creamy white stockings",
+      "accessories": "white lace choker, silver ear cuff, silver ring"
+    },
+    "v2_white_sheer": {
+      "name": "透肉纯欲",
+      "top": "white camisole top, thin straps",
+      "bottom": "white hotpants",
+      "legs": "white sheer pantyhose, translucent white tights",
+      "accessories": "black choker, silver ear cuff, silver ring"
+    },
+    "v3_urban_tactical": {
+      "name": "城市战术风",
+      "inspiration": "新约能天使风格",
+      "top": "red tech jacket, open jacket, white sports bra",
+      "bottom": "black high-waisted shorts, tactical belt",
+      "legs": "black thighhighs, red cross straps on back",
+      "accessories": "red ribbon from shoulder, silver choker, silver ear cuff, silver ring",
+      "color_scheme": "red (main) + black (secondary) + white (accent) + silver (detail)"
+    },
+    "v3_1_new_covenant_exusiai": {
+      "name": "新约能天使复刻版",
+      "inspiration": "明日方舟能天使异格",
+      "top": "red tactical jacket, open jacket, white dress shirt",
+      "bottom": "black high-waisted tactical pants, utility belt with ammo pouches",
+      "legs": "white thighhighs, white over-knee socks, black tactical boots",
+      "accessories": "red flowing cape, golden halo, silver choker, silver ear cuff, silver ring",
+      "color_scheme": "red (main) + black (secondary) + white (accent) + gold (halo)"
+    }
+  },
+  "poses": {
+    "duck_sit": "duck sit, w-sit, sitting on floor, legs folded under",
+    "standing": "standing pose, legs crossed",
+    "face_fix": "full body with FaceDetailer"
+  },
+  "base_settings": {
+    "checkpoint": "plantMilkModelSuite_walnut.safetensors",
+    "loras": [
+      {"name": "kieed.safetensors", "strength": 0.4},
+      {"name": "Artist_style_Rella_-_Illustrious-XL_r1.safetensors", "strength": 0.4},
+      {"name": "KonyaKarasue-000008.safetensors", "strength": 0.3},
+      {"name": "Detailer_NoobAI_Incrs_v1.safetensors", "strength": 0.3},
+      {"name": "Dramatic_Lighting_Slider.safetensors", "strength": 0.3}
+    ],
+    "controlnet": "controlnet-tile-sdxl.safetensors",
+    "upscale": "4x-UltraSharp.pth",
+    "sampler": "dpmpp_2m",
+    "scheduler": "karras",
+    "steps": 30,
+    "cfg": 7
+  },
+  "background": "modern luxury duplex villa, white minimalist interior, white walls, marble floor, clean background, large windows, natural lighting",
+  "version_history": [
+    {"version": "v1.0", "name": "black_seductive", "date": "2026-06-07", "description": "黑色系涩气版，半身像"},
+    {"version": "v1.1", "name": "black_duck_sit", "date": "2026-06-07", "description": "黑色系鸭子坐，展示黑丝短裤"},
+    {"version": "v1.2", "name": "black_face_fix", "date": "2026-06-07", "description": "黑色系全身+FaceDetailer修脸"},
+    {"version": "v1.3", "name": "chair_leg", "date": "2026-06-07", "description": "坐椅子翘腿，展示黑丝腿部线条"},
+    {"version": "v1.4", "name": "wall_lean", "date": "2026-06-07", "description": "倚墙站立，慵懒诱惑感"},
+    {"version": "v1.5", "name": "prone", "date": "2026-06-07", "description": "趴着姿势，双腿抬起展示黑丝"},
+    {"version": "v2.0", "name": "white_angel", "date": "2026-06-07", "description": "纯白天使风，白色毛衣+白色过膝袜"},
+    {"version": "v2.1", "name": "white_sweet", "date": "2026-06-07", "description": "奶白甜酷风，紧身上衣+百褶裙"},
+    {"version": "v2.2", "name": "white_sheer", "date": "2026-06-07", "description": "透肉纯欲风，吊带+热裤+透明白丝"},
+    {"version": "v3.0", "name": "urban_tactical", "date": "2026-06-07", "description": "城市战术风（新约能天使风格），红色机能夹克+黑色短裤+红色绑带过膝袜"},
+    {"version": "v3.1", "name": "new_covenant_exusiai", "date": "2026-06-08", "description": "新约能天使复刻版，红色披风+金色光环+白色过膝袜"}
+  ]
+}

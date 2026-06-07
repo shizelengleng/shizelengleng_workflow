@@ -1,0 +1,14 @@
+# Generated images
+output/
+*.png
+*.jpg
+*.jpeg
+*.webp
+
+# System files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Claude Code
+.claude/
